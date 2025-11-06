@@ -1,0 +1,2 @@
+# Need-to-increase-the-Face-Time-between-the-Patient-and-Clinician
+Aspiring programmer with hands-on experience in Python, LLM &amp; RAG Model. Seeking a challenging role to leverage my coding skills, adapt to emerging technologies, and deliver quality-driven IT solutions as part of a growth-focused team. Looking for a position in an organization where I can develop my skills and contribute to the hospital Sector.
